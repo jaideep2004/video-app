@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden !important;
+  
+}
+
+html{
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+/* Apply color scheme throughout the app */
+a {
+  color: #fd5658;
+}
+
+a:hover {
+  color: #e04d4f;
+}
+
+/* Button styling */
+button {
+  background-color: #fd5658;
+  color: white;
+  border: none;
+}
+
+button:hover {
+  background-color: #e04d4f;
+}
+
+/* Input styling */
+input, select, textarea {
+  border: 1px solid var(--input-border);
+  background-color: var(--card-background);
+  color: var(--text-color);
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #fd5658;
+  outline: none;
+}
+
+/* Chip styling */
+.css-13xfq8m-MuiChip-root {
+  background-color: var(--chip-background);
+  color: var(--chip-text);
+  border: 1px solid var(--border-color);
+}
+
+.css-13xfq8m-MuiChip-root:hover {
+  background-color: var(--hover-background);
+}
+
+.css-13xfq8m-MuiChip-root.MuiChip-clickable:hover {
+  background-color: var(--hover-background);
+}
+
+/* Tab styling */
+.css-1h9z7r5-MuiButtonBase-root-MuiTab-root.Mui-selected {
+  color: #fd5658;
+}
+
+.css-1aquho2-MuiTabs-indicator {
+  background-color: #fd5658;
+}
+
+/* Card styling */
+.css-1d5z41f-MuiPaper-root-MuiCard-root {
+  border: 1px solid var(--border-color);
+  background-color: var(--card-background);
+  color: var(--text-color);
+}
+
+/* Divider styling */
+.css-10o5q5a-MuiDivider-root {
+  border-color: var(--divider-color);
+}
+
+/* Admin dashboard styling */
+.admin-dashboard {
+  background-color: var(--background-color);
+}
